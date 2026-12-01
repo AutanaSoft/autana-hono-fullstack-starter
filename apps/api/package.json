@@ -20,7 +20,7 @@
     "@scalar/hono-api-reference": "^0.12.24",
     "better-auth": "^1.7.27",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.19",
+    "hono": "^4.13.23",
     "hono-rate-limiter": "^0.5.4",
     "pg": "^8.23.1",
     "zod": "^4.6.7"
