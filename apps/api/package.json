@@ -18,7 +18,7 @@
     "@hono/node-server": "^2.1.9",
     "@hono/zod-openapi": "^1.6.3",
     "@scalar/hono-api-reference": "^0.12.24",
-    "better-auth": "^1.7.27",
+    "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.19",
     "hono-rate-limiter": "^0.5.4",
